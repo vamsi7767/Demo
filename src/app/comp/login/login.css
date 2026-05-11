@@ -1,0 +1,23 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #42a5f5, #478ed1);
+}
+
+.card {
+  width: 350px;
+  border-radius: 12px;
+}
+
+.form-control {
+  border-radius: 8px;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #1976d2, #42a5f5);
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
